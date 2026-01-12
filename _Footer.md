@@ -8,3 +8,5 @@ Change your current working directory to /etc and verify it.
 <img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/3a136961-5fb5-48cf-a5ed-627f30164e2c" />
 Create three empty files named report1.txt, report2.txt, and report3.txt in the project_files directory.
 <img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/18187ad3-fc70-4d5f-aace-9322c15f3919" />
+Use the cat command to create a new file named notes.txt and add some text content to it?
+<img width="1920" height="1026" alt="image" src="https://github.com/user-attachments/assets/82593bce-4bd1-4065-b0e2-a9e367af5385" />
