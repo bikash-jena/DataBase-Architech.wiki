@@ -12,3 +12,5 @@ Use the cat command to create a new file named notes.txt and add some text conte
 <img width="1920" height="1026" alt="image" src="https://github.com/user-attachments/assets/82593bce-4bd1-4065-b0e2-a9e367af5385" />
 Display the calendar for the year 2026.
 <img width="1914" height="1023" alt="image" src="https://github.com/user-attachments/assets/5ee8dd85-83b0-40bf-9fcd-d78c049c7ee9" />
+Display the calendar for the month of October 2025.
+<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/9ac1bf31-eb9f-4617-b006-b7e4386ce501" />
