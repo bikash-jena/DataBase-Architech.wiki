@@ -4,3 +4,5 @@ list all files and directories ,including hidden ones, in your current directory
 <img width="1911" height="1020" alt="image" src="https://github.com/user-attachments/assets/ae9068fe-ef62-4741-bf2e-d4cf79ac58c3" />
 Create a directory named project_files inside your Home directory.
 <img width="1912" height="1028" alt="image" src="https://github.com/user-attachments/assets/086dd485-f8cb-492d-8b77-61415abac84d" />
+Change your current working directory to /etc and verify it.
+<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/3a136961-5fb5-48cf-a5ed-627f30164e2c" />
