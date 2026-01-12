@@ -6,3 +6,5 @@ Create a directory named project_files inside your Home directory.
 <img width="1912" height="1028" alt="image" src="https://github.com/user-attachments/assets/086dd485-f8cb-492d-8b77-61415abac84d" />
 Change your current working directory to /etc and verify it.
 <img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/3a136961-5fb5-48cf-a5ed-627f30164e2c" />
+Create three empty files named report1.txt, report2.txt, and report3.txt in the project_files directory.
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/18187ad3-fc70-4d5f-aace-9322c15f3919" />
