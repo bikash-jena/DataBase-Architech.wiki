@@ -14,3 +14,5 @@ Display the calendar for the year 2026.
 <img width="1914" height="1023" alt="image" src="https://github.com/user-attachments/assets/5ee8dd85-83b0-40bf-9fcd-d78c049c7ee9" />
 Display the calendar for the month of October 2025.
 <img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/9ac1bf31-eb9f-4617-b006-b7e4386ce501" />
+Show the current date and time in your terminal.
+<img width="1916" height="1033" alt="image" src="https://github.com/user-attachments/assets/a67e98c1-58d0-4642-908b-dfbb2fbc00d2" />
