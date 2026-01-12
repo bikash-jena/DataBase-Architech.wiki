@@ -2,3 +2,5 @@ Which command will display your current working directory?
 <img width="1914" height="1024" alt="image" src="https://github.com/user-attachments/assets/ed27d848-94c1-4056-a840-8b242700f876" />
 list all files and directories ,including hidden ones, in your current directory in a detailed format ?
 <img width="1911" height="1020" alt="image" src="https://github.com/user-attachments/assets/ae9068fe-ef62-4741-bf2e-d4cf79ac58c3" />
+Create a directory named project_files inside your Home directory.
+<img width="1912" height="1028" alt="image" src="https://github.com/user-attachments/assets/086dd485-f8cb-492d-8b77-61415abac84d" />
